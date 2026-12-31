@@ -173,6 +173,8 @@ class MainActivity : FCLActivity(), OnSelectListener, View.OnClickListener {
             return
         }
         loadBackground()
+        val gpuName = RendererManager.detectGpuProfile()
+        Toast.makeText(this, "FOCHAO Engine: Оптимизация под $gpuName активна | @FOCHAO", Toast.LENGTH_LONG).show()
         ThemeEngine.getInstance().addRefreshListener(themeRefreshListener)
 
         RemoteMod.registerEmptyRemoteMod(

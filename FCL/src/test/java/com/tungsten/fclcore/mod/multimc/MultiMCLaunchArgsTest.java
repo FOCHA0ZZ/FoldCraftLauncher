@@ -114,7 +114,7 @@ public class MultiMCLaunchArgsTest {
         map.put("${auth_uuid}", "uuid-x");
         map.put("${auth_access_token}", "token-x");
         map.put("${user_type}", "msa");
-        map.put("${version_type}", "Fold Craft Launcher");
+        map.put("${version_type}", "FOCHAO Launcher");
         map.put("${resolution_width}", "1920");
         map.put("${resolution_height}", "1080");
         return map;
@@ -247,7 +247,7 @@ public class MultiMCLaunchArgsTest {
                         "--uuid", "uuid-x",
                         "--accessToken", "token-x",
                         "--userType", "msa",
-                        "--versionType", "Fold Craft Launcher",
+                        "--versionType", "FOCHAO Launcher",
                         "--fml.neoForgeVersion", "21.1.242",
                         "--fml.fmlVersion", "4.0.43",
                         "--fml.mcVersion", "1.21.1",
@@ -280,7 +280,7 @@ public class MultiMCLaunchArgsTest {
                         "--clientId", "${clientid}",
                         "--xuid", "${auth_xuid}",
                         "--userType", "msa",
-                        "--versionType", "Fold Craft Launcher",
+                        "--versionType", "FOCHAO Launcher",
                         "--width", "1920",
                         "--height", "1080",
                         "--fml.neoForgeVersion", "21.1.242",
@@ -318,7 +318,7 @@ public class MultiMCLaunchArgsTest {
                         "--uuid", "uuid-x",
                         "--accessToken", "token-x",
                         "--userType", "msa",
-                        "--versionType", "Fold Craft Launcher",
+                        "--versionType", "FOCHAO Launcher",
                         "--width", "1920",
                         "--height", "1080"),
                 remainder);

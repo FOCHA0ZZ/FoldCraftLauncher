@@ -23,7 +23,7 @@ import java.util.Locale;
 
 /**
  * 地区判定，移植自 HMCL 的 RegionUtils（HMCL-dev/HMCL#7017），并合入 #7020 对 UTC+8 非中国大陆时区的排除。
- * 仅凭本机时区与系统地区判断，不联网、不查询网络归属地（FoldCraftLauncher#1955）。
+ * 仅凭本机时区与系统地区判断，不联网、不查询网络归属地（FOCHAOLauncher#1955）。
  */
 public final class RegionUtils {
 

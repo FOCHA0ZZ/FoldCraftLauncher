@@ -322,7 +322,7 @@ class VersionSettingPage(
             }
 
             VersionSettingTag.INSTALL_JAVA -> installDialog(
-                "https://github.com/FCL-Team/FoldCraftLauncher/releases/tag/java",
+                "https://github.com/FCL-Team/FOCHAOLauncher/releases/tag/java",
                 "https://pan.quark.cn/s/a5f230c3da03"
             )
 

@@ -1,5 +1,5 @@
 /*
- * Fold Craft Launcher
+ * FOCHAO Launcher
  * SDL 集成状态桥（由启动器与游戏 JVM 共享），移植自 ZalithLauncher2 feat/sdl3
  * 手柄热插拔主动同步参考 ZL2 PR #2204（https://github.com/ZalithLauncher/ZalithLauncher2/pull/2204）
  */

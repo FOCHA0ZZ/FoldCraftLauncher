@@ -1,5 +1,5 @@
 /*
- * Fold Craft Launcher
+ * FOCHAO Launcher
  * SDL 集成相关设置（SharedPreferences "launcher" 杂项设置）
  */
 package com.tungsten.fcl.game.sdl

@@ -1,5 +1,5 @@
 /*
- * Fold Craft Launcher
+ * FOCHAO Launcher
  * 首次手柄输入时的输入模式选择弹窗（对齐 ZalithLauncher2 的 GamepadModePromptDialog）
  */
 package com.tungsten.fcl.game.sdl

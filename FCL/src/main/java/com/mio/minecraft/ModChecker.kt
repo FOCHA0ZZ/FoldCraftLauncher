@@ -86,7 +86,7 @@ class ModChecker(val context: Context, val version: String) {
                             context.getString(
                                 R.string.mod_check_replay,
                                 mod.file.toFile().name,
-                                "https://github.com/FCL-Team/FoldCraftLauncher/releases/download/ffmpeg/Pojav.FFmpeg.Plugin.1.1.APK",
+                                "https://github.com/FCL-Team/FOCHAOLauncher/releases/download/ffmpeg/Pojav.FFmpeg.Plugin.1.1.APK",
                                 "https://pan.quark.cn/s/6201574edb62"
                             )
                         )

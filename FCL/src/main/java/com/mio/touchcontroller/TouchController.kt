@@ -24,7 +24,7 @@ class TouchController(
 ) {
     var client: LauncherProxyClient? = null
         private set
-    private val socketName = "FoldCraftLauncher"
+    private val socketName = "FOCHAOLauncher"
 
     //handleTouchEvent
     private val pointerIdMap = SparseIntArray()

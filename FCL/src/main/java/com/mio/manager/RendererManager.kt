@@ -129,8 +129,18 @@ object RendererManager {
     fun findRenderer(id: String): Renderer? = rendererList.find { it.id == id }
 
     @JvmStatic
+    fun detectGpuProfile(): String {
+        val hw = (android.os.Build.HARDWARE + " " + android.os.Build.BOARD).lowercase()
+        return if (hw.contains("qcom") || hw.contains("snapdragon") || hw.contains("adreno")) {
+            "Adreno"
+        } else {
+            "Mali / Immortalis"
+        }
+    }
+
+    @JvmStatic
     fun getRenderer(id: String): Renderer {
-        return rendererList.find { it.id == id } ?: RENDERER_NGGL4ES
+        return rendererList.find { it.id == id } ?: RENDERER_MOBILEGLUES
     }
 
 }
