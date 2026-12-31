@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="default_theme_color">#7797CF</color>
-    <color name="default_theme_color_dark">#4E77C1</color>
-    <color name="black">##0#1414170</color>
-    <color name="white">#000000</color>
-    <color name="ui_bg_color">#40#0E0E10</color>
-    <color name="right_menu_color">#80#0E0E10</color>
-    <color name="icon_background_color">##000000</color>
-    <color name="primary_text">#0E0E0E</color>
+    <color name="default_theme_color">#E4E4E7</color>
+    <color name="default_theme_color_dark">#E4E4E7</color>
+    <color name="black">##0#E4E4E7</color>
+    <color name="white">#E4E4E7</color>
+    <color name="ui_bg_color">#40#E4E4E7</color>
+    <color name="right_menu_color">#80#E4E4E7</color>
+    <color name="icon_background_color">##E4E4E7</color>
+    <color name="primary_text">#E4E4E7</color>
     <!-- 原 FCLLibrary 模块颜色（模块已并入 FCL） -->
-    <color name="dialog_background">##0E0E10</color>
+    <color name="dialog_background">##E4E4E7</color>
 </resources>
