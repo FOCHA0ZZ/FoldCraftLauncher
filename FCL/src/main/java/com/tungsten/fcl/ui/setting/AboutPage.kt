@@ -189,7 +189,7 @@ class AboutPage(context: Context?, id: Int) : FCLPage(context, id, R.layout.page
         private val LINKS = listOf(
             LinkItem(R.string.about_launcher, "https://fcl-team.github.io/"),
             LinkItem(R.string.about_developer, "https://github.com/FCL-Team"),
-            LinkItem(R.string.community_discord, "https://t.me/FOCHAO"),
+            LinkItem(R.string.community_discord, "https://t.me/FOCHAOrepack"),
             LinkItem(R.string.community_qq, null),
             LinkItem(R.string.about_sponsor, "https://afdian.com/@tungs"),
             LinkItem(R.string.about_source, "https://github.com/FCL-Team/FOCHAOLauncher"),
